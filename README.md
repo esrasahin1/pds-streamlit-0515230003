@@ -149,5 +149,5 @@ Generative AI tools, including ChatGPT, were used as supporting tools during the
 The dataset selection, project decisions, implementation review, application testing, and interpretation of results were part of the student's project work. The student reviewed and tested the implementation and is able to explain the main programming concepts, model decisions, and project results.
 
 ## Project Links
-- **GitHub Repository:** To be added.
-- **Deployed Streamlit Application:** To be added.
+- **GitHub Repository:** https://github.com/esrasahin1/pds-streamlit-0515230003
+- **Live Streamlit App:** https://pds-app-0515230003-t2y6r2y9ahikvg7pkrxfrl.streamlit.app/
