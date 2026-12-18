@@ -150,4 +150,4 @@ The dataset selection, project decisions, implementation review, application tes
 
 ## Project Links
 - **GitHub Repository:** https://github.com/esrasahin1/pds-streamlit-0515230003
-- **Live Streamlit App:** https://pds-app-0515230003-t2y6r2y9ahikvg7pkrxfrl.streamlit.app/
+- **Live Streamlit App:** https://beyond-the-downloads.streamlit.app/
